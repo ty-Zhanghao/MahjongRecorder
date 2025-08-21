@@ -1,0 +1,21 @@
+<Application x:Class="MahjongRecorder.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:MahjongRecorder.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- 转换器资源 -->
+                               <converters:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+                   <converters:LoadingStatusConverter x:Key="LoadingStatusConverter"/>
+                   <converters:AverageScoreConverter x:Key="AverageScoreConverter"/>
+                   <converters:StringToVisibilityConverter x:Key="StringToVisibilityConverter"/>
+                   <converters:InverseBooleanConverter x:Key="InverseBooleanConverter"/>
+                   <converters:HuPaiBackgroundConverter x:Key="HuPaiBackgroundConverter"/>
+            
+            <!-- 全局样式 -->
+            <Style TargetType="Window">
+                <Setter Property="FontFamily" Value="Microsoft YaHei"/>
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
